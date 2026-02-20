@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0b0b0b;
+  color: #fff;
+}
+
+.hero {
+  height: 100vh;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.headline {
+  font-size: 4rem;
+  letter-spacing: 0.4rem;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.headline span {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.stat {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.stat p {
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+.visual {
+  position: absolute;
+  bottom: -50px;
+  text-align: center;
+}
+
+.visual img {
+  width: 420px;
+  transform: translateY(100px);
+}
+
+.spacer {
+  height: 150vh;
+}
+
+.footer-text{
+    border-top:2px solid rgb(213, 210, 210);
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    color: rgb(213, 210, 210);
+}
